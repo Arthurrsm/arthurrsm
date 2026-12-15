@@ -1,10 +1,12 @@
------
-
 <div align="center">
-<img align="center" alt="Header" src="https://github.com/Arthurrsm/arthurrsm/blob/main/img/github-header-image%20(3).png"/>
+  <img src="img/banner.png" alt="Arthur Rodrigues — IA, plugins de Minecraft, sites e projetos fora da caixa" width="100%"/>
 </div>
 
------
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3EE0B8&center=true&vCenter=true&width=620&lines=Transformo+ideias+em+projetos+que+funcionam;Plugins+de+Minecraft+%7C+Sites+%7C+Ferramentas;Intelig%C3%AAncia+Artificial+como+parceira+de+cria%C3%A7%C3%A3o" alt="Typing SVG"/>
+
+</div>
 
 <div align="center">
 <table>
@@ -12,10 +14,6 @@
  <td align="center" colspan="11"></td>
 </tr> 
 <tr>
-<td><a href="https://github.com/arthurrsm" target="_blank"><img src="https://github.com/Arthurrsm/arthurrsm/blob/main/img/211904_social_github_icon.png" width="50px" height="50px"/></a>
-</td>
-<td><a href="https://replit.com/@arthurrsm"><img src="https://github.com/joaopauloaramuni/joaopauloaramuni/blob/main/img/replit3.svg?raw=true" width="50px" height="50px"/></a>
-</td>
 <td><a href="mailto:arthur_rsm@hotmail.com" target="_blank"><img src="https://github.com/joaopauloaramuni/joaopauloaramuni/blob/main/img/gmail3.png?raw=true" width="50px" height="50px"/></a>
 </td>
 <td><a href="https://wa.me/5531992509605" target="_blank"><img src="https://github.com/joaopauloaramuni/joaopauloaramuni/blob/main/img/wpp2.png?raw=true" width="50px" height="50px"/></a>
@@ -31,33 +29,51 @@
  <td align="center" colspan="11"></td>
 </tr> 
 </table>
-
-</div>
-<div align="justify">
-<i><b>Olá</b> :wave:, sou o <code>Arthur</code>, moro em BH sou streamer e Analista de Infraestrutura. Atualmente eu estudo Ciência da Computação na universidade <a href="https://newtonpaiva.br/" target="_blank">Newton Paiva</a>.</i> :man_teacher:<br />
 </div>
 
------
+---
 
-<div>
-  <div>
-    <details>
-    <summary><img height="20" alt="GIF" src="https://github.com/joaopauloaramuni/joaopauloaramuni/blob/main/img/spotify.gif?raw=true"/> Arthurrsm's Spotify Data</summary>
-    <a href="https://data-card-for-spotify.herokuapp.com/card?user_id=creeper224hd">
-      <img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=creeper224hd" alt="Data Card for Spotify">
-    </a>
-    </details>
-  </div>
-  <div>
-    <a href="https://www.last.fm/pt/user/arthurrsm" target="_blank"><img align="right" width="400px" height="270px" alt="lastfm" src="https://lastfm-recently-played.vercel.app/api?user=arthurrsm&width=400"/></a>
-  </div>
-  <div>
-    <img alt="Spotify" width="200px" height="270px" src="https://spotify-github-profile.vercel.app/api/view?uid=creeper224hd&cover_image=true&theme=default"/> &nbsp; &nbsp; 
-    <img alt="Spotify list" width="220px" height="270px" src="https://spotify-recently-played-readme.vercel.app/api?user=creeper224hd&count=10"/>
-  </div>
+### 👋 Sobre mim
+
+Sou um entusiasta de tecnologia que gosta de tirar ideias do papel. Bacharel em **Ciência da Computação**, uso a base que a faculdade me deu para construir coisas que normalmente ninguém faz — e faço questão de que funcionem de verdade.
+
+- 🤖 Trabalho lado a lado com **Inteligência Artificial** para criar, testar e entregar projetos mais rápido
+- ⛏️ Desenvolvo e adapto **plugins para servidores de Minecraft** (Paper / Java)
+- 🌐 Crio **sites** e ferramentas com foco em resolver problemas reais
+- 🎮 Curto mexer em **jogos e no Windows** por dentro: otimizadores, instaladores e mods
+- 💡 Gosto de projetos diferentes, daqueles que exigem pesquisa, engenharia e criatividade
+
+---
+
+### 🚀 Projetos em destaque
+
+| Projeto | O que é |
+| --- | --- |
+| ⚔️ [**SimpleClans 1.21.11**](https://github.com/Arthurrsm/SimpleClans-1.21.11) | Port do plugin SimpleClans para Paper 1.21.11 (Java 21), com WorldGuard 7 e integração com Vault, PlaceholderAPI, LuckPerms e DiscordSRV |
+| ✅ [**Minhas Tarefas**](https://github.com/Arthurrsm/minhas-tarefas) | Widget de tarefas para Windows com ditado por voz offline e atualização automática |
+| 🧩 [**Hyfree**](https://github.com/Arthurrsm/Hyfree) | Instalador e atualizador automático do Hytale, com suporte a caminhos longos |
+| ⚡ [**TutuhOptimizer**](https://github.com/Arthurrsm/TutuhOptimizer) | Otimizador do Windows voltado para jogos |
+| 🏰 [**Swift MC**](https://swiftmc.com.br) | Servidor de Minecraft com mundo, lore e sistemas próprios — plugins, site e wiki |
+
+---
+
+### 🛠️ Ferramentas que eu uso
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,py,js,html,css,powershell,mysql,git,github,vscode,windows,linux&theme=dark" alt="Tecnologias"/>
 </div>
 
------
+---
 
-<img alt="Profile visitors" src="https://komarev.com/ghpvc/?username=arthurrsm"/>
+### 🎧 O que estou ouvindo
 
+<div align="center">
+  <a href="https://open.spotify.com/user/creeper224hd"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=creeper224hd&cover_image=true&theme=default&show_offline=false&background_color=0b0f17&interchange=false&bar_color=3ee0b8&bar_color_cover=true" alt="Tocando agora no Spotify" height="260"/></a>
+  <a href="https://www.last.fm/user/arthurrsm"><img src="https://lastfm-recently-played.vercel.app/api?user=arthurrsm&width=400" alt="Ouvidas recentemente (Last.fm)" height="260"/></a>
+</div>
+
+---
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=arthurrsm&label=Visitas&color=3ee0b8&style=flat-square" alt="Visitas ao perfil"/>
+</div>

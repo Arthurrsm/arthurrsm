@@ -50,9 +50,9 @@ Sou um entusiasta de tecnologia que gosta de tirar ideias do papel. Bacharel em 
 | Projeto | O que é |
 | --- | --- |
 | ⚔️ [**SimpleClans 1.21.11**](https://github.com/Arthurrsm/SimpleClans-1.21.11) | Port do plugin SimpleClans para Paper 1.21.11 (Java 21), com WorldGuard 7 e integração com Vault, PlaceholderAPI, LuckPerms e DiscordSRV |
+| 🎬 [**MediaTools**](https://mediatools-one.vercel.app) | 35 ferramentas de vídeo, áudio, legendas e imagem que rodam direto no navegador, sem enviar seus arquivos para servidor nenhum — também com app para Windows |
 | ✅ [**Minhas Tarefas**](https://github.com/Arthurrsm/minhas-tarefas) | Widget de tarefas para Windows com ditado por voz offline e atualização automática |
 | 🧩 [**Hyfree**](https://github.com/Arthurrsm/Hyfree) | Instalador e atualizador automático do Hytale, com suporte a caminhos longos |
-| ⚡ [**TutuhOptimizer**](https://github.com/Arthurrsm/TutuhOptimizer) | Otimizador do Windows voltado para jogos |
 | 🏰 [**Swift MC**](https://swiftmc.com.br) | Servidor de Minecraft com mundo, lore e sistemas próprios — plugins, site e wiki |
 
 ---
@@ -60,12 +60,12 @@ Sou um entusiasta de tecnologia que gosta de tirar ideias do papel. Bacharel em 
 ### 🛠️ Ferramentas que eu uso
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,py,js,html,css,powershell,mysql,git,github,vscode,windows,linux&theme=dark" alt="Tecnologias"/>
+  <img src="https://skillicons.dev/icons?i=java,py,js,ts,nextjs,html,css,powershell,mysql,git,github,vercel,vscode,windows,linux&theme=dark" alt="Tecnologias"/>
 </div>
 
 ---
 
-### 🎧 O que estou ouvindo
+### <img height="22" alt="Spotify" src="https://github.com/joaopauloaramuni/joaopauloaramuni/blob/main/img/spotify.gif?raw=true"/> O que estou ouvindo
 
 <div align="center">
   <a href="https://open.spotify.com/user/creeper224hd"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=creeper224hd&cover_image=true&theme=default&show_offline=false&background_color=0b0f17&interchange=false&bar_color=3ee0b8&bar_color_cover=true" alt="Tocando agora no Spotify" height="260"/></a>

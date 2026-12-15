@@ -50,7 +50,7 @@ Sou um entusiasta de tecnologia que gosta de tirar ideias do papel. Bacharel em 
 | Projeto | O que é |
 | --- | --- |
 | ⚔️ [**SimpleClans 1.21.11**](https://github.com/Arthurrsm/SimpleClans-1.21.11) | Port do plugin SimpleClans para Paper 1.21.11 (Java 21), com WorldGuard 7 e integração com Vault, PlaceholderAPI, LuckPerms e DiscordSRV |
-| 🎬 [**MediaTools**](https://mediatools-one.vercel.app) | 35 ferramentas de vídeo, áudio, legendas e imagem que rodam direto no navegador, sem enviar seus arquivos para servidor nenhum — também com app para Windows |
+| 🎬 [**MediaTools**](https://github.com/Arthurrsm/mediatools) | 35 ferramentas de vídeo, áudio, legendas e imagem que rodam direto no navegador, sem enviar seus arquivos para servidor nenhum — também com app para Windows |
 | ✅ [**Minhas Tarefas**](https://github.com/Arthurrsm/minhas-tarefas) | Widget de tarefas para Windows com ditado por voz offline e atualização automática |
 | 🧩 [**Hyfree**](https://github.com/Arthurrsm/Hyfree) | Instalador e atualizador automático do Hytale, com suporte a caminhos longos |
 | 🏰 [**Swift MC**](https://swiftmc.com.br) | Servidor de Minecraft com mundo, lore e sistemas próprios — plugins, site e wiki |

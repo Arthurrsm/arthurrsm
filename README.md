@@ -68,7 +68,7 @@ Sou um entusiasta de tecnologia que gosta de tirar ideias do papel. Bacharel em 
 ### <img height="22" alt="Spotify" src="https://github.com/joaopauloaramuni/joaopauloaramuni/blob/main/img/spotify.gif?raw=true"/> O que estou ouvindo
 
 <div align="center">
-  <a href="https://open.spotify.com/user/creeper224hd"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=creeper224hd&cover_image=true&theme=default&show_offline=false&background_color=0b0f17&interchange=false&bar_color=3ee0b8&bar_color_cover=true" alt="Tocando agora no Spotify" height="260"/></a>
+  [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=creeper224hd&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=creeper224hd&redirect=true)
   <a href="https://www.last.fm/user/arthurrsm"><img src="https://lastfm-recently-played.vercel.app/api?user=arthurrsm&width=400" alt="Ouvidas recentemente (Last.fm)" height="260"/></a>
 </div>
 

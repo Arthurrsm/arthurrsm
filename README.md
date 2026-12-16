@@ -41,7 +41,7 @@ Sou um entusiasta de tecnologia que gosta de tirar ideias do papel. Bacharel em 
 - ⛏️ Desenvolvo e adapto **plugins para servidores de Minecraft** (Paper / Java)
 - 🌐 Crio **sites** e ferramentas com foco em resolver problemas reais
 - 🎮 Curto mexer em **jogos e no Windows** por dentro: otimizadores, instaladores e mods
-- 💡 Gosto de projetos diferentes, daqueles que exigem pesquisa, engenharia e criatividade
+- 💡 Gosto de projetos diferentes. Daqueles que exigem pesquisa, engenharia e criatividade
 
 ---
 
